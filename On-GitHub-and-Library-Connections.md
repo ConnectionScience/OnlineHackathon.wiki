@@ -1,4 +1,4 @@
-Today at a session of the annual CALI Conference, a participant posed the following question in our corresponding Slack Channel: 
+Today at a [session of the annual CALI Conference](http://mit.edu/law/onlinehackathon), a participant posed the following question in our corresponding Slack Channel: 
 
 @xyz - you mention the power of repositories: what about libraries?
 ... 
