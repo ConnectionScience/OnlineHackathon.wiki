@@ -5,8 +5,8 @@ CALIhack Outline for Session Planning:
 * Content migrated from: https://docs.google.com/document/d/1IcCrBLcJQI75Xn_bUA6ysdN9Z3X2az_JXxyqvexXP7c/edit#
 
 ## Topic
-* Full Snapshot in html as of 7pm June 19, 2016 at: http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html 
-* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.brc1mix009as
+* Full File Snapshot in html as of 7pm June 19, 2016 at: http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html 
+* Jump to "Topic" Header: http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.brc1mix009as
 
 ## Description
 * http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.4tm8cam153y6
