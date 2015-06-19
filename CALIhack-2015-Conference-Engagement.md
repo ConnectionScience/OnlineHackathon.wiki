@@ -5,16 +5,23 @@ CALIhack Outline for Session Planning:
 * Content migrated from: https://docs.google.com/document/d/1IcCrBLcJQI75Xn_bUA6ysdN9Z3X2az_JXxyqvexXP7c/edit#
 * Snapshot in html as of 7pm June 19, 2016 at: http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html 
 
-# Topic
-## http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.brc1mix009as
+## Topic
+* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.brc1mix009as
 
-# Description
-## http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.4tm8cam153y6
+## Description
+* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.4tm8cam153y6
 
-## Concept of Rounds
-### http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.x0320h8eejze
+### Concept of Rounds
+* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.x0320h8eejze
 
-## Why Twitter For Rounds?
-## Technical Process/Configurations/Links
-## General Context, Background & Potential Configurations
-# Next Steps
+### Why Twitter For Rounds?
+* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.c5y6uez38kj9
+
+### Technical Process/Configurations/Links
+* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.wui1tii1fds3
+
+### General Context, Background & Potential Configurations
+* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.m46iuopijfkk
+
+## Next Steps
+* http://firsttodisclose.github.io/OnlineHackathon/CALIhack.html#h.f1uk9fv4r9kw
