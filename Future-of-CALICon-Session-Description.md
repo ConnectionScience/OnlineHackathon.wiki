@@ -17,6 +17,6 @@ This session will be an open discussion about possible futures for the CALI Conf
  
 ## Schedule info
 
-* Time slot:   20 June 12:00 - 13:00 (Mountain Time, 2pm-4pm Eastern)
+* Time slot:   20 June 12:00 - 13:00 (Mountain Time, 2pm-3pm Eastern)
 * Room:   190
 * Status:   Accepted 
