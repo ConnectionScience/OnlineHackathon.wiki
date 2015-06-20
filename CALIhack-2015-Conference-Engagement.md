@@ -1,6 +1,7 @@
 CALIhack Outline for Session Planning:
 
-**NOTICE:** This Wiki Page is public and the content provided in this doc is contributed and shared under Creative Commons Attribution License.
+**NOTICE:** 
+* The Content of This Wiki is Shared Under [Creative Commons Attribution License](https://creativecommons.org/licenses/by/3.0/us).
 * This Wiki Page relates to closing topic at the [Future of CALIcon Session](https://github.com/FirstToDisclose/OnlineHackathon/wiki/Future-of-CALICon-Session-Description)
 * The content on this Wiki Page was migrated from this [Google Doc](https://docs.google.com/document/d/1IcCrBLcJQI75Xn_bUA6ysdN9Z3X2az_JXxyqvexXP7c/edit#)
 
