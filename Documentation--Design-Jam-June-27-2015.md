@@ -10,16 +10,18 @@
 * Whiteboard from June 27, 2015
 https://github.com/FirstToDisclose/OnlineHackathon/blob/gh-pages/documentation/images/june27.JPG
 
-![](https://github.com/FirstToDisclose/OnlineHackathon/tree/gh-pages/documentation/images)
+![](https://raw.githubusercontent.com/FirstToDisclose/OnlineHackathon/gh-pages/documentation/images/june27.JPG)
+
 6/27
 
 # Recap:
 
-* wefilm inspired video as data
+* wefilm inspired underestandable example of community video production as datadriven large scale hackathon project
 sharktank inspired evaluation of idea, engagement (panel experts)
+
 pitch: discovery mechanism
 
-Meeting outline:
+# Meeting outline:
 •development of hackerthon (life cycle of online hackathon)
 judging criteria: novelty, functionality, usability, value for intended users, sustainabilty
 •code from a shanghai coder (github to cards)
