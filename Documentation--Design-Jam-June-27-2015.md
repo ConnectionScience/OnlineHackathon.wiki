@@ -7,11 +7,14 @@
 
 # Decided to have pretty full documentation going forward.  (hence this page)
 
+* Whiteboard from June 27, 2015
+https://github.com/FirstToDisclose/OnlineHackathon/blob/gh-pages/documentation/images/june27.JPG
 
 6/27
 
-Recap:
-wefilm inspired video as data
+# Recap:
+
+* wefilm inspired video as data
 sharktank inspired evaluation of idea, engagement (panel experts)
 pitch: discovery mechanism
 
