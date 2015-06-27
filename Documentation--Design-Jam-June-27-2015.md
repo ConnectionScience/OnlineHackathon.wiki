@@ -98,7 +98,7 @@ e.g. video
 * trailer
 * Distribution
 
-Differentiations between OnlineHackathon and a Conventional Hackathon Generalized from Example Above
+# Differentiations between OnlineHackathon and a Conventional Hackathon Generalized from Example Above
 + Modular
 + Preferences/Ratings Recommendation System(feedback + evaluation)
 + Narrow template/guiderail results in new value
