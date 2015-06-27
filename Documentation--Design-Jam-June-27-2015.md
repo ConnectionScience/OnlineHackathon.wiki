@@ -10,6 +10,7 @@
 * Whiteboard from June 27, 2015
 https://github.com/FirstToDisclose/OnlineHackathon/blob/gh-pages/documentation/images/june27.JPG
 
+![](https://github.com/FirstToDisclose/OnlineHackathon/tree/gh-pages/documentation/images)
 6/27
 
 # Recap:
