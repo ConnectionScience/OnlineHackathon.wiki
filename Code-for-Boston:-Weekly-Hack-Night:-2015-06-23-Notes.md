@@ -44,7 +44,7 @@ hackathon:
 5. Presentations
 6. Wrap
 
-[https://c1.staticflickr.com/1/341/19075134336_0635439f70_k.jpg]
+(https://c1.staticflickr.com/1/341/19075134336_0635439f70_k.jpg)
 
 ## Competitive Analysis
 
@@ -69,7 +69,7 @@ There are several applications that would mirror what we're building:
 - Polling
 - Analytics
 
-[https://c2.staticflickr.com/4/3913/18913618090_3ff9bb9fb5_k.jpg]
+(https://c2.staticflickr.com/4/3913/18913618090_3ff9bb9fb5_k.jpg)
 
 ## User Stories
 
@@ -81,7 +81,7 @@ There are several applications that would mirror what we're building:
 - Review 
 - Hackathon Privacy 
 
-[https://c1.staticflickr.com/1/416/18913679598_a4cfe94ff5_k.jpg]
+(https://c1.staticflickr.com/1/416/18913679598_a4cfe94ff5_k.jpg)
 
 ## Implementation 
 
@@ -110,4 +110,4 @@ following lists the expected architecture once OH completes:
 + Authentication Provider (if integrating with FD)
 + Schedule 
 
-[https://c1.staticflickr.com/1/345/19075130286_194edc0e51_k.jpg]
+(https://c1.staticflickr.com/1/345/19075130286_194edc0e51_k.jpg)
